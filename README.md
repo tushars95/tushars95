@@ -1,6 +1,8 @@
 # Tushar Singh
 
-AI engineer in Stockholm. I build LLM agents, RAG pipelines and the Python services around them, and I care most about what happens when the model gets it wrong.
+I build AI agents that know when to stop and ask a person.
+
+I'm an AI engineer in Stockholm, working with LLM agents, RAG pipelines and the Python services around them.
 
 I started in data analysis, moved through forecasting and machine learning, and now work mostly with generative AI. That is seven years so far, for retail, energy and manufacturing clients. I have a degree in electrical engineering and a postgraduate diploma in data science.
 
